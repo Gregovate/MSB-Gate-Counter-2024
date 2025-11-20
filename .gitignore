@@ -13,15 +13,16 @@ Thumbs.db
 .pio/libdeps/
 .pio/build/
 
-# --- Firmware artifacts ---
-firmware/
-*.elf
-*.bin
-*.map
-
-# --- Logs ---
+# --- Logs (per date folders) ---
 logs/
 
+# --- Private config (never push) ---
+include/secrets.h
+
+# --- Local-only library (licensed, keep off GitHub) ---
+lib/ElegantOTAPro-3-1-4/
+
 # --- Other typical build artifacts ---
+*.elf
 *.map
 *.log
